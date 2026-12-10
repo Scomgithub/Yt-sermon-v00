@@ -11,6 +11,7 @@ Load the matching skill before you start (Claude Code reads `.claude/skills/`):
 - `sermon-clip-pipeline` — download, transcribe, cut, denoise, loudness, captions, render
 - `sermon-clip-cover` — frame grab, optional Real-ESRGAN, rembg cutout, white sticker cover
 - `sermon-reel-hook-and-caption` — cover hooklines and Instagram / TikTok / Threads captions
+- `make-video` — video, audio and caption text rules only (cut, join, fades, denoise, loudness, captions); no cover or layout design
 
 ## Standing rules
 

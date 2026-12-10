@@ -139,6 +139,7 @@ with `scripts/sync-skills.sh --check`. `AGENTS.md` and `CLAUDE.md` point at thes
 | `sermon-clip-pipeline` | turning a YouTube sermon into a 9:16 captioned reel with this template |
 | `sermon-clip-cover` | grabbing a frame, optional ESRGAN, rembg cutout, and the white sticker cover |
 | `sermon-reel-hook-and-caption` | writing cover hooklines and Instagram / TikTok / Threads captions |
+| `make-video` | video, audio and caption text rules only: cut, join, fades, denoise, loudness, captions (no cover or layout design) |
 
 Work files (`work/`, raw source downloads, intermediate footage) stay local. The repo already
 ships the Real-ESRGAN weights, the OFL fonts (including Archivo Black), and one example clip in
